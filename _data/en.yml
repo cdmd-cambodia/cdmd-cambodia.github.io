@@ -230,15 +230,15 @@ team:
 
         His expertise covers disability rights, inclusive education, organizational leadership, and program management. He is especially committed to children and youth with disabilities. His work has been recognized with the Rehabilitation International Centennial Award (2023) and Gold Medals from the Royal Government of Cambodia (2009 and 2012).
     - name: "Yuki Kanayama"
-      role: "Research Director"
+      role: "Research Manager"
       photo: "/assets/images/team2.jpg"
       initials: "N2"
       bio: "Mr. Yuki Kanayama is a development economist with more than eight years of experience in research and impact evaluation. His research uses randomized controlled trials and quasi-experimental methods to identify \"what works\" to improve the livelihoods of people in Cambodia. His areas of focus include education, social protection, and micro-enterprise development. His work has been published in peer-reviewed journals, including the Journal of Development Studies."
-    - name: "[Name 3]"
-      role: "Project Manager"
-      photo: ""
-      initials: "VV"
-      bio: "[Under Construction!] Short biography."
+    - name: "Rojanet Ty"
+      role: "Communications Manager"
+      photo: "/assets/images/team3.jpg"
+      initials: "N3"
+      bio: "Ms. Rojanet Ty is a development professional with more than 15 years of experience in program management, operational leadership, and organizational development. She brings strong expertise in disability inclusion, gender equality, education, and community development. She is passionate about advancing inclusive communication, strengthening the organization's visibility, and supporting the effective management of digital platforms for disability rights and inclusion."
 
 # ---------------- RESOURCES ----------------
 # Newest first. Put PDFs in assets/docs/ and write the path in "file".
