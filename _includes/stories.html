@@ -1,0 +1,53 @@
+{%- assign s = site.data[page.lang].stories -%}
+{%- if s and s.items and s.items.size > 0 %}
+<section class="section stories" aria-labelledby="stories-title">
+  <div class="wrap">
+    <h2 id="stories-title">{{ s.title }}</h2>
+    {% if s.intro and s.intro != "" %}<p class="sub">{{ s.intro }}</p>{% endif %}
+    <div class="carousel" data-carousel>
+      <div class="carousel-track" tabindex="0" aria-label="{{ s.title }}">
+        {%- for st in s.items %}
+        <article class="story-slide" aria-roledescription="slide" aria-label="{{ forloop.index }} / {{ s.items.size }}">
+          {%- if st.photo and st.photo != "" %}
+          <img class="story-bg" src="{{ st.photo | relative_url }}" alt="" loading="lazy">
+          {%- endif %}
+          <div class="story-overlay">
+            <blockquote class="story-quote">“{{ st.quote }}”</blockquote>
+            <p class="story-name">{{ st.name }}{% if st.detail and st.detail != "" %}<span>{{ st.detail }}</span>{% endif %}</p>
+            <span class="story-more">{{ s.read_more }} <span aria-hidden="true">→</span></span>
+          </div>
+          <button type="button" class="story-open" data-story="story-{{ forloop.index }}"><span class="sr-only">{{ s.read_more }}: {{ st.name }}</span></button>
+        </article>
+        {%- endfor %}
+      </div>
+      {%- if s.items.size > 1 %}
+      <div class="carousel-controls">
+        <button type="button" class="carousel-btn" data-prev aria-label="{{ s.prev }}">←</button>
+        <div class="carousel-dots">
+          {%- for st in s.items %}
+          <button type="button" class="carousel-dot" data-dot="{{ forloop.index0 }}" aria-label="{{ forloop.index }} / {{ s.items.size }}"></button>
+          {%- endfor %}
+        </div>
+        <button type="button" class="carousel-btn" data-next aria-label="{{ s.next }}">→</button>
+      </div>
+      {%- endif %}
+    </div>
+  </div>
+  {%- for st in s.items %}
+  <dialog class="story-dialog" id="story-{{ forloop.index }}" aria-labelledby="story-{{ forloop.index }}-title">
+    <div class="story-dialog-inner">
+      <button type="button" class="story-close" data-close aria-label="{{ s.close }}">×</button>
+      {%- if st.photo and st.photo != "" %}
+      <img class="story-dialog-img" src="{{ st.photo | relative_url }}" alt="{{ st.photo_alt }}">
+      {%- endif %}
+      <div class="story-dialog-body">
+        <h3 id="story-{{ forloop.index }}-title">{{ st.name }}</h3>
+        {% if st.detail and st.detail != "" %}<p class="story-detail">{{ st.detail }}</p>{% endif %}
+        <blockquote class="story-dialog-quote">“{{ st.quote }}”</blockquote>
+        {{ st.story | markdownify }}
+      </div>
+    </div>
+  </dialog>
+  {%- endfor %}
+</section>
+{%- endif %}
