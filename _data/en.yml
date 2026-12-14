@@ -351,22 +351,28 @@ stories:
   prev: "Previous story"
   next: "Next story"
   items:
-    - name: "[Name 1]"
-      detail: "[e.g., Former student, Takeo Province]"
-      photo: "/assets/images/story1.jpg"
+    - name: "Sang Sok"
+      detail: "Visual and physical disabilities in Kampot"
+      photo: "/assets/images/story1.png"
       photo_alt: "[Short description of the photo]"
-      quote: "[One or two sentences in the person's own words.]"
+      quote: "From Dependence to Independence: A Small Business, A Brighter Future"
       story: |
-        [Under Construction!] The full story. For example: the person's situation before CDMD's support, what changed, and where they are today.
+        Mr. Sang Sok is a man with visual and physical disabilities living in Kampot Province. Before receiving support from the CDMD, he struggled to find employment and earn a living. He depended heavily on his family and faced significant challenges in supporting himself and contributing to the care of his elderly mother. Despite these barriers, Mr. Sang Sok never gave up his dream of becoming independent.
 
-        Leave a blank line between paragraphs.
-    - name: "[Name 2]"
-      detail: "[e.g., Tailor, Kampong Speu Province]"
-      photo: "/assets/images/story2.jpg"
+        In July 2025, CDMD provided start-up financial assistance to help him establish a small food-selling business. With this support, he began selling pork rice, fried noodles, fried rice, and other affordable meals. Today, his business generates approximately US$35 in daily sales, including an estimated US$10 in profit. More importantly, he has gained a valuable opportunity to earn his own income, contribute to his family, and live with greater confidence and dignity.
+        
+        His journey demonstrates that persons with disabilities are capable entrepreneurs when they are given equal opportunities and appropriate support.
+    - name: "Smart Women with Disabilities Soap-Making Association"
+      detail: "Community-based group of eight members in Kampong Cham"
+      photo: "/assets/images/story2.png"
       photo_alt: "[Short description of the photo]"
-      quote: "[One or two sentences in the person's own words.]"
+      quote: "Empowering Women with Disabilities Through Soap-Making: Building Livelihoods, Dignity, and Independence"
       story: |
-        [Under Construction!] The full story.
+        The Smart Women with Disabilities Soap-Making Association, based in Trapeang Chi Neang Village, Lvea Commune, Prey Chhor District, Kampong Cham Province, is a community-based group of eight members, including four women with disabilities and four women without disabilities. United by a shared commitment to improving their livelihoods, the members work together to produce soap as a small-scale income-generating enterprise. Their initiative demonstrates the power of solidarity, inclusive participation, and collective entrepreneurship in creating economic opportunities for women.
+
+        On July 2, 2025, under the generous support of Mr. Yuki Kanayama, Mr. Nhip Thy, representing the CDMD, provided US$300 in financial assistance to the association to help increase its soap production capacity and strengthen its small business. This support was more than a financial contribution. It represented an investment in the abilities, aspirations, and economic potential of women with disabilities. This approach encourages local ownership, financial responsibility, and the potential to extend livelihood support to other persons with disabilities in the future.
+        
+        The association represents an inspiring example of how small-scale enterprise development can empower women with disabilities to participate in economic activities, strengthen their confidence, and work toward greater financial independence.
 
 donate:
   intro: "Your support helps persons with disabilities and their families in Cambodia learn, work, and live with dignity."
