@@ -7,6 +7,7 @@ nav:
   team: "Team"
   resources: "Resources"
   join: "Join Us"
+  donate: "Donate"
 
 ui:
   skip: "Skip to main content"
@@ -340,3 +341,65 @@ join:
       subject: "Survey and evaluation inquiry"
   contact_title: "Contact Us"
   contact_text: "For any other inquiries, please contact Nhip Thy, our Executive Director, by email:"
+
+  
+stories:
+  title: "Success Stories"
+  intro: "Hear from people whose lives have changed through CDMD's work."
+  read_more: "Read full story"
+  close: "Close"
+  prev: "Previous story"
+  next: "Next story"
+  items:
+    - name: "[Name 1]"
+      detail: "[e.g., Former student, Takeo Province]"
+      photo: "/assets/images/story1.jpg"
+      photo_alt: "[Short description of the photo]"
+      quote: "[One or two sentences in the person's own words.]"
+      story: |
+        [Under Construction!] The full story. For example: the person's situation before CDMD's support, what changed, and where they are today.
+
+        Leave a blank line between paragraphs.
+    - name: "[Name 2]"
+      detail: "[e.g., Tailor, Kampong Speu Province]"
+      photo: "/assets/images/story2.jpg"
+      photo_alt: "[Short description of the photo]"
+      quote: "[One or two sentences in the person's own words.]"
+      story: |
+        [Under Construction!] The full story.
+
+donate:
+  intro: "Your support helps persons with disabilities and their families in Cambodia learn, work, and live with dignity."
+  pledge_number: "100%"
+  pledge_text: "of your donation goes directly to our projects."
+  pledge_note: "Our team works on a voluntary basis, so no part of your donation is used for salaries. Fees charged by banks for transfers are not included."
+  impact_title: "What Your Donation Can Do"
+  impact_intro: "These examples show what different amounts can support."
+  impact:
+    - amount: "[XX] USD"
+      text: "[e.g., School supplies and a uniform for one child with a disability for a school year]"
+    - amount: "[XX] USD"
+      text: "[e.g., Transport to school for one child for a month]"
+    - amount: "[XX] USD"
+      text: "[e.g., A vocational training course for one young person with a disability]"
+  how_title: "How to Donate"
+  bank_title: "International bank transfer"
+  bank:
+    - label: "Account name"
+      value: "[Account name]"
+    - label: "Account number"
+      value: "[Account number]"
+    - label: "Bank"
+      value: "[Bank name]"
+    - label: "SWIFT/BIC code"
+      value: "[SWIFT code]"
+    - label: "Bank address"
+      value: "[Bank address]"
+    - label: "Currency"
+      value: "USD"
+  khqr_title: "KHQR (in Cambodia)"
+  khqr_image: ""
+  khqr_alt: "KHQR code for donations to CDMD"
+  khqr_text: "Scan with any banking app in Cambodia that supports KHQR."
+  after_text: "After your donation, please let us know by email so that we can thank you and send a receipt:"
+  reports_link: "See how we use funds in our annual reports"
