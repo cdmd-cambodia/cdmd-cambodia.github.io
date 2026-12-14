@@ -18,6 +18,8 @@ nav:
     slug: "resources/"
   - key: join
     slug: "join/"
+  - key: donate
+    slug: "donate/"
 
 markdown: kramdown
 exclude:
