@@ -200,3 +200,33 @@ join:
   other_text: "[Under Construction!]"
   contact_title: "[Under Construction!]"
   contact_text: "[Under Construction!]"
+
+
+stories:
+  title: "[Under Construction!]"
+  read_more: "[Under Construction!]"
+  close: "[Under Construction!]"
+  prev: "[Under Construction!]"
+  next: "[Under Construction!]"
+  items: []
+
+donate:
+  intro: "[Under Construction!]"
+  pledge_number: "100%"
+  pledge_text: "[Under Construction!]"
+  pledge_note: "[Under Construction!]"
+  impact_title: "[Under Construction!]"
+  impact:
+    - amount: "[XX] USD"
+      text: "[Under Construction!]"
+  how_title: "[Under Construction!]"
+  bank_title: "[Under Construction!]"
+  bank:
+    - label: "[Under Construction!]"
+      value: "[Under Construction!]"
+  khqr_title: "KHQR"
+  khqr_image: ""
+  khqr_alt: "KHQR"
+  khqr_text: "[Under Construction!]"
+  after_text: "[Under Construction!]"
+  reports_link: "[Under Construction!]"
