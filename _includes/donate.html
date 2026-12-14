@@ -1,0 +1,57 @@
+{%- assign t = site.data[page.lang] -%}
+{%- assign d = t.donate -%}
+
+<section class="page-head wrap">
+  <h1>{{ t.nav.donate }}</h1>
+  <p class="sub">{{ d.intro }}</p>
+</section>
+
+<section class="section wrap">
+  <div class="pledge">
+    <p class="pledge-number">{{ d.pledge_number }}</p>
+    <div>
+      <p class="pledge-text">{{ d.pledge_text }}</p>
+      <p class="pledge-note">{{ d.pledge_note }}</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-tint" aria-labelledby="impact">
+  <div class="wrap">
+    <h2 id="impact">{{ d.impact_title }}</h2>
+    {% if d.impact_intro and d.impact_intro != "" %}<p class="sub">{{ d.impact_intro }}</p>{% endif %}
+    <div class="impact-grid">
+      {%- for it in d.impact %}
+      <div class="impact-card">
+        <p class="impact-amount">{{ it.amount }}</p>
+        <p>{{ it.text }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section wrap" aria-labelledby="how">
+  <h2 id="how">{{ d.how_title }}</h2>
+  <div class="donate-grid">
+    <div class="donate-box">
+      <h3>{{ d.bank_title }}</h3>
+      <dl class="bank-details">
+        {%- for b in d.bank %}
+        <div><dt>{{ b.label }}</dt><dd>{{ b.value }}</dd></div>
+        {%- endfor %}
+      </dl>
+    </div>
+    <div class="donate-box khqr">
+      <h3>{{ d.khqr_title }}</h3>
+      {%- if d.khqr_image and d.khqr_image != "" %}
+      <img src="{{ d.khqr_image | relative_url }}" alt="{{ d.khqr_alt }}" width="240" height="240">
+      {%- else %}
+      <div class="form-placeholder">[KHQR code: Under Construction!]</div>
+      {%- endif %}
+      <p>{{ d.khqr_text }}</p>
+    </div>
+  </div>
+  <p class="donate-after">{{ d.after_text }} <a href="mailto:{{ t.footer.email }}">{{ t.footer.email }}</a></p>
+  <p class="donate-after"><a href="{{ '/' | append: page.lang | append: '/resources/' | relative_url }}">{{ d.reports_link }}</a></p>
+</section>
