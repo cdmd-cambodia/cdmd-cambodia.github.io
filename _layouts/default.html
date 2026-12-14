@@ -26,7 +26,7 @@
     <nav id="site-nav" class="site-nav" aria-label="{{ t.ui.menu }}">
       <ul>
         {%- for p in site.nav %}
-        <li><a href="{{ '/' | append: page.lang | append: '/' | append: p.slug | relative_url }}"{% if p.key == page.key %} aria-current="page"{% endif %}>{{ t.nav[p.key] }}</a></li>
+        <li class="nav-{{ p.key }}"><a href="{{ '/' | append: page.lang | append: '/' | append: p.slug | relative_url }}"{% if p.key == page.key %} aria-current="page"{% endif %}>{{ t.nav[p.key] }}</a></li>
         {%- endfor %}
         <li class="lang-switch"><a href="{{ '/' | append: other | append: '/' | append: page.slug | relative_url }}" lang="{{ other }}" hreflang="{{ other }}">{{ t.ui.other_language }}</a></li>
       </ul>
