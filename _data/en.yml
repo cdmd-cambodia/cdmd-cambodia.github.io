@@ -382,12 +382,12 @@ donate:
   impact_title: "What Your Donation Can Do"
   impact_intro: "These examples show what different amounts can support."
   impact:
-    - amount: "20 USD"
-      text: "Provides school materials, such as textbooks and a backpack, for one child with a disability."
     - amount: "50 USD"
-      text: "Helps the family of a child with a disability buy nutritious food for one week."
-    - amount: "300 USD"
-      text: "Helps a person with a disability start a small business."
+      text: "Support Inclusive Education: Provide school uniforms, backpacks, and essential learning materials for students with disabilities."
+    - amount: "100 USD"
+      text: "Improve Health and Independence: Help persons with disabilities access healthcare, rehabilitation, and assistive devices."
+    - amount: "500 USD"
+      text: "Empower Economic Independence: Help persons with disabilities start small businesses and build sustainable livelihoods."
   how_title: "How to Donate"
   bank_title: "International bank transfer"
   bank:
